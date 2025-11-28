@@ -1,0 +1,13 @@
+{
+  "best_model": {
+    "name": "logreg",
+    "type": "sklearn",
+    "path": "logreg.pkl",
+    "metrics": {
+      "accuracy": 0.805,
+      "precision": 0.83125,
+      "recall": 0.9172413793103448,
+      "roc_auc": 0.7749216300940439
+    }
+  }
+}
